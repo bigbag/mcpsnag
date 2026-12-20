@@ -3,7 +3,7 @@
 [![Go Version](https://img.shields.io/github/go-mod/go-version/bigbag/mcpsnag)](https://github.com/bigbag/mcpsnag)
 [![Build](https://img.shields.io/github/actions/workflow/status/bigbag/mcpsnag/build.yaml?branch=master)](https://github.com/bigbag/mcpsnag/actions/workflows/build.yaml)
 [![Release](https://img.shields.io/github/v/release/bigbag/mcpsnag)](https://github.com/bigbag/mcpsnag/releases/latest)
-[![license](https://img.shields.io/github/license/bigbag/mcpsnag.svg)](https://github.com/bigbag/mcpsnag/blob/master/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/bigbag/mcpsnag/blob/master/LICENSE)
 
 A curl-like CLI tool for testing and debugging [MCP (Model Context Protocol)](https://modelcontextprotocol.io/docs/getting-started/intro) servers over HTTP.
 
@@ -360,4 +360,4 @@ Restart the agent after you add the link. Do not copy `SKILL.md`. A copy does no
 
 ## License
 
-MIT License - see [LICENSE](LICENSE) file.
+[MITNC-1.0](LICENSE).
